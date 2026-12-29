@@ -1,0 +1,4 @@
+Contact: https://github.com/jeeganvoid-del
+Expires: 2027-12-29T00:00:00Z
+Preferred-Languages: en
+Canonical: https://jeeganvoid-del.github.io/.well-known/security.txt
